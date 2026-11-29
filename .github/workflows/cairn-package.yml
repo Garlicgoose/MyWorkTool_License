@@ -48,7 +48,21 @@ jobs:
               environment.write('RELEASE_TITLE=Cairn '+document['display_version']+'\n')
               environment.write('PRERELEASE='+str(beta).lower()+'\n')
               environment.write('UPDATE_MANIFEST=cairn/'+('beta-update.json' if beta else 'update.json')+'\n')
-          Path('cairn/release-notes.txt').write_text('\n'.join(document['notes'])+'\n',encoding='utf-8')
+          assets=Path(os.environ['RUNNER_TEMP'])/'cairn-extra-assets'
+          assets.mkdir(exist_ok=True)
+          for asset in document.get('assets',[]):
+              filename=asset['filename']
+              assert Path(filename).name==filename and filename.endswith(('.zip','.txt','.json'))
+              digest=hashlib.sha256();total=0
+              with (assets/filename).open('wb') as destination:
+                  for part in asset['parts']:
+                      path=(root/part['file']).resolve();assert path.is_relative_to(root)
+                      data=path.read_bytes()
+                      assert len(data)==part['size'] and hashlib.sha256(data).hexdigest()==part['sha256']
+                      destination.write(data);digest.update(data);total+=len(data)
+              assert total==asset['size'] and digest.hexdigest()==asset['sha256']
+          with open(os.environ['GITHUB_ENV'],'a',encoding='utf-8') as environment:environment.write('EXTRA_FILES_DIR='+str(assets)+'\n')
+          Path('cairn/release-notes.txt').write_text(document.get('release_body') or '\n'.join(document['notes'])+'\n',encoding='utf-8')
           print('Verified complete installer:',document['sha256'])
           PY
       - name: Publish verified installer
@@ -66,6 +80,9 @@ jobs:
             else
               gh release create "$RELEASE_TAG" "$PACKAGE_FILE" --title "$RELEASE_TITLE" --notes-file cairn/release-notes.txt
             fi
+          fi
+          if compgen -G "$EXTRA_FILES_DIR/*" >/dev/null; then
+            gh release upload "$RELEASE_TAG" "$EXTRA_FILES_DIR"/* --clobber
           fi
       - name: Publish update manifest
         env:

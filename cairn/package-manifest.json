@@ -1,36 +1,77 @@
 {
-  "version": "1.0.12-beta.2",
-  "display_version": "1.12 beta",
-  "filename": "Cairn_1.0.12-beta.2_x64-setup.exe",
-  "tag": "cairn-v1.12-beta.2",
+  "version": "1.0.15-beta.2",
+  "display_version": "1.15 beta",
+  "filename": "Cairn_1.0.15-beta.2_x64-setup.exe",
+  "tag": "cairn-v1.15-beta.2",
   "channel": "beta",
   "prerelease": true,
-  "size": 143896133,
-  "sha256": "75fdcd4f84b7d9d0d61ccdeef7d49642ceec88122f6f43cd01a4dd36942ff575",
+  "size": 143996406,
+  "sha256": "efd0736d0743352ad8d4613437cfb3dc49b0e47ef34c47eb0d50f6c8e0f938b3",
   "parts": [
     {
-      "file": "artifacts/1.0.12-beta.2/verified/installer-001.part",
+      "file": "artifacts/1.0.15-beta.2/verified/installer-001.part",
       "size": 78643200,
-      "sha256": "c9c66f9782d350dd22cbf9b46c280e343b188e84266a543489e83ac34262c339"
+      "sha256": "7cf30c3b316762875ed61d7afe4e13cbf7c1777929fc55c9833cb631519c7647"
     },
     {
-      "file": "artifacts/1.0.12-beta.2/verified/installer-002.part",
-      "size": 65252933,
-      "sha256": "0cab7d11b1b9de4d7b60e728cffc6754a5e73a81c1acf0681f025955d5094821"
+      "file": "artifacts/1.0.15-beta.2/verified/installer-002.part",
+      "size": 65353206,
+      "sha256": "80add63891f8a08c5acc12c152c1ccaa6f18d83d8ff6d9a91cd9d6ff4c8f6edd"
     }
   ],
   "notes": [
-    "测试版本，建议先在公司测试目录完成多机验证。",
-    "新增数据共用开关、共享空间及分享码。",
-    "付款数据库和业务流程支持多人查看与编辑。",
-    "修复重复导入本机业务历史时的步骤记录冲突，重复历史记录不会再次新增。",
-    "历史步骤内容与共享记录不一致时，提示核对并保留双方记录。",
-    "业务编辑显示占用状态，保存时检查记录版本。",
-    "重复付款登记、网络中断及待处理记录提供明确提示。",
-    "共享业务暂不展示邮件或本机附件绑定。",
-    "提高审核合并步骤条在各配色下的可读性。",
-    "移除工具箱的 Bondex 报价更新。",
-    "PDF 编辑器新增电子章展示副本处理，减少资源重复复制并检查输出外观。",
-    "电子章模式保留可见外观；数字签名验签请使用未改动的原件。"
+    "统一输入框、下拉菜单与焦点样式，修复文字遮挡和搜索框重叠；支持六套配色及轻柔动效。",
+    "收紧路径卡片、空列表和统计面板，减少常驻说明文字，改进设置与表单对齐。",
+    "更新应用图标和左上角标志为「C 路标」。",
+    "付款邮件逐项显示重复或发送错误原因；经典 Outlook 发送状态可辅助核对，读取不到时保留人工确认登记。",
+    "HK FedEx／HK EI 审核合并增加真实事件进度反馈，失败项可单独重试，已完成输出与发送登记状态保留。",
+    "PNP 支持 Kerry、Bondex、DSV 的标准明细和常见表头映射导入；同一运单的不同运输段、科目、路线与供应商费用分别保留，运单数量按 HAWB 去重。",
+    "PNP 新增完整运单费用查询、描述统计及月度费用变化拆解，支持按供应商、运输类型、科目和目的地查看贡献明细。",
+    "PDF 支持整文件、逐页拖动及当前页码到目标位置的直接移动，并扩展阅读预览与撤销／重做。",
+    "首次从较早数据结构升级时，会先生成校验备份，再一次性重建旧 Case／业务流程记录；付款与用车数据保留。已迁移设备不会再次清理。"
+  ],
+  "release_body": "# Cairn 1.15 Beta.2\n\n- 统一输入框、下拉菜单与焦点样式，修复文字遮挡和搜索框重叠；支持六套配色及轻柔动效。\n- 收紧路径卡片、空列表和统计面板，减少常驻说明文字，改进设置与表单对齐。\n- 更新应用图标和左上角标志为「C 路标」。\n- 付款邮件逐项显示重复或发送错误原因；经典 Outlook 发送状态可辅助核对，读取不到时保留人工确认登记。\n- HK FedEx／HK EI 审核合并增加真实事件进度反馈，失败项可单独重试，已完成输出与发送登记状态保留。\n- PNP 支持 Kerry、Bondex、DSV 的标准明细和常见表头映射导入；同一运单的不同运输段、科目、路线与供应商费用分别保留，运单数量按 HAWB 去重。\n- PNP 新增完整运单费用查询、描述统计及月度费用变化拆解，支持按供应商、运输类型、科目和目的地查看贡献明细。\n- PDF 支持整文件、逐页拖动及当前页码到目标位置的直接移动，并扩展阅读预览与撤销／重做。\n\nWindows x64。便携版请完整解压后运行 `cairn.exe`，保留同目录的全部运行文件。\n\n升级提示：首次从较早的数据结构升级时，会先生成校验备份，再一次性重建旧 Case／业务流程记录；付款与用车数据保留。已完成该迁移的设备不会再次清理。建议升级前另做一次数据备份。\n\n验证：前端 245 项通过；Python 全套 313 项成功（3 项环境跳过）；Rust 39 项通过（1 项忽略）；132 次主题与窗口布局检查通过。Outlook 使用模拟接口验证，发送结果仍需人工核验。\n",
+  "assets": [
+    {
+      "filename": "Cairn_1.0.15-beta.2_x64-portable.zip",
+      "size": 155813935,
+      "sha256": "1d8536d1b7312c19e2a3c3bce0dfb651af0777f38b1c6b358a0ad4bedf89fa08",
+      "parts": [
+        {
+          "file": "artifacts/1.0.15-beta.2/verified/portable-001.part",
+          "size": 78643200,
+          "sha256": "597c1a7582ad4658336a8dcc2cb96f6279c068d181f119f09f5cd4bc9e48b740"
+        },
+        {
+          "file": "artifacts/1.0.15-beta.2/verified/portable-002.part",
+          "size": 77170735,
+          "sha256": "9002151c77244671bdc0a252e7a07e713d4a467a529b82c7667aa7c169140136"
+        }
+      ]
+    },
+    {
+      "filename": "SHA256SUMS.txt",
+      "size": 205,
+      "sha256": "3eca27980780b09cf13607a8fdb873dbcfc71a0b359d9b15a3de4df5baa94403",
+      "parts": [
+        {
+          "file": "artifacts/1.0.15-beta.2/verified/checksums-001.part",
+          "size": 205,
+          "sha256": "3eca27980780b09cf13607a8fdb873dbcfc71a0b359d9b15a3de4df5baa94403"
+        }
+      ]
+    },
+    {
+      "filename": "Cairn_1.0.15-beta.2_app-files.json",
+      "size": 12133,
+      "sha256": "93354b2f7fa7f641c884c6f4f4c0ae9860c4966822e8d076729f6a5eb320cd30",
+      "parts": [
+        {
+          "file": "artifacts/1.0.15-beta.2/verified/app-files-001.part",
+          "size": 12133,
+          "sha256": "93354b2f7fa7f641c884c6f4f4c0ae9860c4966822e8d076729f6a5eb320cd30"
+        }
+      ]
+    }
   ]
 }
