@@ -73,5 +73,6 @@
         }
       ]
     }
-  ]
+  ],
+  "transport": "binary-parts-v1"
 }
