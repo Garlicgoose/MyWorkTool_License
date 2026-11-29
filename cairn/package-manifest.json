@@ -51,13 +51,13 @@
     },
     {
       "filename": "SHA256SUMS.txt",
-      "size": 205,
-      "sha256": "3eca27980780b09cf13607a8fdb873dbcfc71a0b359d9b15a3de4df5baa94403",
+      "size": 203,
+      "sha256": "db79cb3ef8f296acecab654e2fa649f0028600ba845f836e4b30ff7318168e88",
       "parts": [
         {
           "file": "artifacts/1.0.15-beta.2/verified/checksums-001.part",
-          "size": 205,
-          "sha256": "3eca27980780b09cf13607a8fdb873dbcfc71a0b359d9b15a3de4df5baa94403"
+          "size": 203,
+          "sha256": "db79cb3ef8f296acecab654e2fa649f0028600ba845f836e4b30ff7318168e88"
         }
       ]
     },
@@ -74,5 +74,5 @@
       ]
     }
   ],
-  "transport": "binary-parts-v1"
+  "transport": "binary-parts-v1-lf-checksums"
 }
