@@ -1,78 +1,77 @@
 {
-  "version": "1.0.15-beta.2",
+  "version": "1.0.15-beta.3",
   "display_version": "1.15 beta",
-  "filename": "Cairn_1.0.15-beta.2_x64-setup.exe",
-  "tag": "cairn-v1.15-beta.2",
+  "filename": "Cairn_1.0.15-beta.3_x64-setup.exe",
+  "tag": "cairn-v1.15-beta.3",
   "channel": "beta",
   "prerelease": true,
-  "size": 143996406,
-  "sha256": "efd0736d0743352ad8d4613437cfb3dc49b0e47ef34c47eb0d50f6c8e0f938b3",
+  "size": 144009200,
+  "sha256": "37dd779ffb45d7e6117bea312efa7bb533c041568404b7cfb097cb028b807da6",
   "parts": [
     {
-      "file": "artifacts/1.0.15-beta.2/verified/installer-001.part",
+      "file": "artifacts/1.0.15-beta.3/verified/installer-001.part",
       "size": 78643200,
-      "sha256": "7cf30c3b316762875ed61d7afe4e13cbf7c1777929fc55c9833cb631519c7647"
+      "sha256": "f4683ebe95cb31ed5095899ba0122bba7ce7ede836c28200f8f5ffb3793c75d8"
     },
     {
-      "file": "artifacts/1.0.15-beta.2/verified/installer-002.part",
-      "size": 65353206,
-      "sha256": "80add63891f8a08c5acc12c152c1ccaa6f18d83d8ff6d9a91cd9d6ff4c8f6edd"
+      "file": "artifacts/1.0.15-beta.3/verified/installer-002.part",
+      "size": 65366000,
+      "sha256": "04d7e9d76483f6f87b3641eeafa388a8dcc1df7f6f762a62c6f9cce10d236f44"
     }
   ],
   "notes": [
-    "统一输入框、下拉菜单与焦点样式，修复文字遮挡和搜索框重叠；支持六套配色及轻柔动效。",
-    "收紧路径卡片、空列表和统计面板，减少常驻说明文字，改进设置与表单对齐。",
-    "更新应用图标和左上角标志为「C 路标」。",
-    "付款邮件逐项显示重复或发送错误原因；经典 Outlook 发送状态可辅助核对，读取不到时保留人工确认登记。",
-    "HK FedEx／HK EI 审核合并增加真实事件进度反馈，失败项可单独重试，已完成输出与发送登记状态保留。",
-    "PNP 支持 Kerry、Bondex、DSV 的标准明细和常见表头映射导入；同一运单的不同运输段、科目、路线与供应商费用分别保留，运单数量按 HAWB 去重。",
-    "PNP 新增完整运单费用查询、描述统计及月度费用变化拆解，支持按供应商、运输类型、科目和目的地查看贡献明细。",
-    "PDF 支持整文件、逐页拖动及当前页码到目标位置的直接移动，并扩展阅读预览与撤销／重做。",
-    "首次从较早数据结构升级时，会先生成校验备份，再一次性重建旧 Case／业务流程记录；付款与用车数据保留。已迁移设备不会再次清理。"
+    "修复导航重复分组下拉框，保留侧边分组并适配窄布局。",
+    "PDF 文件和页面改用可靠的指针拖动；文件平滑换位，页面放到目标页前，保留撤销与直接页码移动。",
+    "PNP 统一货代全名与简称的筛选和统计分组；长尾费用图增加对数刻度与清晰区间，保留原始费用明细。",
+    "Case、业务流程显示创建时的添加人，后续编辑保留原名。",
+    "共享数据静默更新，付款变化优先同步；不同付款申请可同时发送，重复编号检查保留。",
+    "共享付款登记忙时提示当前操作人，本机记录保留并自动补登；重复确认保留原有登记 ID。",
+    "减少重复缓存写入和共享目录查询，关闭共享时停止定时同步。",
+    "旧版首次升级会先备份并一次性重建旧 Case／流程；已完成迁移不会再次清理。付款与用车记录保留。"
   ],
-  "release_body": "# Cairn 1.15 Beta.2\n\n- 统一输入框、下拉菜单与焦点样式，修复文字遮挡和搜索框重叠；支持六套配色及轻柔动效。\n- 收紧路径卡片、空列表和统计面板，减少常驻说明文字，改进设置与表单对齐。\n- 更新应用图标和左上角标志为「C 路标」。\n- 付款邮件逐项显示重复或发送错误原因；经典 Outlook 发送状态可辅助核对，读取不到时保留人工确认登记。\n- HK FedEx／HK EI 审核合并增加真实事件进度反馈，失败项可单独重试，已完成输出与发送登记状态保留。\n- PNP 支持 Kerry、Bondex、DSV 的标准明细和常见表头映射导入；同一运单的不同运输段、科目、路线与供应商费用分别保留，运单数量按 HAWB 去重。\n- PNP 新增完整运单费用查询、描述统计及月度费用变化拆解，支持按供应商、运输类型、科目和目的地查看贡献明细。\n- PDF 支持整文件、逐页拖动及当前页码到目标位置的直接移动，并扩展阅读预览与撤销／重做。\n\nWindows x64。便携版请完整解压后运行 `cairn.exe`，保留同目录的全部运行文件。\n\n升级提示：首次从较早的数据结构升级时，会先生成校验备份，再一次性重建旧 Case／业务流程记录；付款与用车数据保留。已完成该迁移的设备不会再次清理。建议升级前另做一次数据备份。\n\n验证：前端 245 项通过；Python 全套 313 项成功（3 项环境跳过）；Rust 39 项通过（1 项忽略）；132 次主题与窗口布局检查通过。Outlook 使用模拟接口验证，发送结果仍需人工核验。\n",
+  "release_body": "Cairn 1.15 beta.3\n\n- 修复导航重复分组下拉框，保留侧边分组并适配窄布局。\n- PDF 文件和页面改用可靠的指针拖动；文件平滑换位，页面放到目标页前，保留撤销与直接页码移动。\n- PNP 统一货代全名与简称的筛选和统计分组；长尾费用图增加对数刻度与清晰区间，保留原始费用明细。\n- Case、业务流程显示创建时的添加人，后续编辑保留原名。\n- 共享数据静默更新，付款变化优先同步；不同付款申请可同时发送，重复编号检查保留。\n- 共享付款登记忙时提示当前操作人，本机记录保留并自动补登；重复确认保留原有登记 ID。\n- 减少重复缓存写入和共享目录查询，关闭共享时停止定时同步。\n- 旧版首次升级会先备份并一次性重建旧 Case／流程；已完成迁移不会再次清理。付款与用车记录保留。\n",
   "assets": [
     {
-      "filename": "Cairn_1.0.15-beta.2_x64-portable.zip",
-      "size": 155813935,
-      "sha256": "1d8536d1b7312c19e2a3c3bce0dfb651af0777f38b1c6b358a0ad4bedf89fa08",
+      "filename": "Cairn_1.0.15-beta.3_x64-portable.zip",
+      "size": 155819878,
+      "sha256": "f79e7bf3ca358f1686c5f98d482a6a4733e7d05210ac3a0a1930e2545b044a7c",
       "parts": [
         {
-          "file": "artifacts/1.0.15-beta.2/verified/portable-001.part",
+          "file": "artifacts/1.0.15-beta.3/verified/portable-001.part",
           "size": 78643200,
-          "sha256": "597c1a7582ad4658336a8dcc2cb96f6279c068d181f119f09f5cd4bc9e48b740"
+          "sha256": "44e927e791de65b36c8ecc387c0a17d4cd20e21c0da3fe87fafc4232cbf4b38f"
         },
         {
-          "file": "artifacts/1.0.15-beta.2/verified/portable-002.part",
-          "size": 77170735,
-          "sha256": "9002151c77244671bdc0a252e7a07e713d4a467a529b82c7667aa7c169140136"
+          "file": "artifacts/1.0.15-beta.3/verified/portable-002.part",
+          "size": 77176678,
+          "sha256": "0248f74b5d93deabe6505d8eb022025e84f36620e6792bd8fa76df5d5882a664"
         }
       ]
     },
     {
       "filename": "SHA256SUMS.txt",
       "size": 203,
-      "sha256": "db79cb3ef8f296acecab654e2fa649f0028600ba845f836e4b30ff7318168e88",
+      "sha256": "f3b1433ad68e0e8bcbf43218c907da77fc03cb9499357825a6080addecc0f194",
       "parts": [
         {
-          "file": "artifacts/1.0.15-beta.2/verified/checksums-001.part",
+          "file": "artifacts/1.0.15-beta.3/verified/checksums-001.part",
           "size": 203,
-          "sha256": "db79cb3ef8f296acecab654e2fa649f0028600ba845f836e4b30ff7318168e88"
+          "sha256": "f3b1433ad68e0e8bcbf43218c907da77fc03cb9499357825a6080addecc0f194"
         }
       ]
     },
     {
-      "filename": "Cairn_1.0.15-beta.2_app-files.json",
+      "filename": "Cairn_1.0.15-beta.3_app-files.json",
       "size": 12133,
-      "sha256": "93354b2f7fa7f641c884c6f4f4c0ae9860c4966822e8d076729f6a5eb320cd30",
+      "sha256": "40a9a02f765f0312ca8bcd18f30c19e8d0dfb6febb0c6dea8a5a43c006366199",
       "parts": [
         {
-          "file": "artifacts/1.0.15-beta.2/verified/app-files-001.part",
+          "file": "artifacts/1.0.15-beta.3/verified/app-files-001.part",
           "size": 12133,
-          "sha256": "93354b2f7fa7f641c884c6f4f4c0ae9860c4966822e8d076729f6a5eb320cd30"
+          "sha256": "40a9a02f765f0312ca8bcd18f30c19e8d0dfb6febb0c6dea8a5a43c006366199"
         }
       ]
     }
   ],
-  "transport": "binary-parts-v1-lf-checksums"
+  "transport": "binary-parts-v1"
 }
