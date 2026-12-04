@@ -1,0 +1,360 @@
+{
+  "version": "1.0.18-beta.1",
+  "files": [
+    {
+      "file": "cairn.exe",
+      "sha256": "293f448582a637e13986293dbcf0ec75dc02c3db3d9071657684a15595b3c66c",
+      "bytes": 9963520
+    },
+    {
+      "file": "verity-worker.exe",
+      "sha256": "41272375a2b8656e85e68f3a54308a705fb21251a5b68ba3626e0261c3e21380",
+      "bytes": 111725837
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "sha256": "f166ef2d3d541ffbbcf1a96940200a44b473dd59137f56e3c49bb5330ae83000",
+      "bytes": 967
+    },
+    {
+      "file": "tools/Cairn_Cover_PNP_Builder.xlsm",
+      "sha256": "a5d2120b3372374da035185c9bab8ab4f8cdbbb3f300fde85087109fac2fa40f",
+      "bytes": 126168
+    },
+    {
+      "file": "templates/Cairn_账单登记模板.xlsx",
+      "sha256": "36855eedda3a02a55c10e4d1722a0fddec9733f989efab182000c5a4093bf404",
+      "bytes": 14848
+    },
+    {
+      "file": "templates/Bondex_2026_Recon_v2.xlsx",
+      "sha256": "4495c63c2f1ac452b8bf98b864145c990691fdf870ec6a1c132c01c25345c351",
+      "bytes": 553372
+    },
+    {
+      "file": "resources/README.md",
+      "sha256": "134cfc7d4c2f605424b81189a3da814ad30b3304862d6115c620113951eebfe8",
+      "bytes": 495
+    },
+    {
+      "file": "tesseract/libarchive-13.dll",
+      "sha256": "5f25546a72ea6a78f172d285fff03e11d163383ad2997977c9144201982e1f0c",
+      "bytes": 790117
+    },
+    {
+      "file": "tesseract/libb2-1.dll",
+      "sha256": "7fb8418a1172042dab5227fcd466b1bf293737f5b5cf35359e851516227f109c",
+      "bytes": 34372
+    },
+    {
+      "file": "tesseract/libbrotlicommon.dll",
+      "sha256": "dd6984f7c9d6ac1995aa40862e48b4165b1acf5adeecd95ffdf35e479c73f633",
+      "bytes": 143397
+    },
+    {
+      "file": "tesseract/libbrotlidec.dll",
+      "sha256": "3005ec619e34e436e31d41c2a329f272d8f97422e2304563771bdf75cf411b23",
+      "bytes": 61436
+    },
+    {
+      "file": "tesseract/libbz2-1.dll",
+      "sha256": "b79cd3a7102e359ef6324e98966a67939e58ec2b651ae2847cae84a4dfa453f7",
+      "bytes": 100964
+    },
+    {
+      "file": "tesseract/libcairo-2.dll",
+      "sha256": "987dbebbfb2de844ab0e7bdd95e4c5ec913adc62f8f0fe8332c0cbe06c967ed9",
+      "bytes": 1224975
+    },
+    {
+      "file": "tesseract/libcrypto-3-x64.dll",
+      "sha256": "9e94b4f9b03099b29f2ab33ff01b107ecd62625bd60a3b752c32cd7aa1e351b1",
+      "bytes": 5298204
+    },
+    {
+      "file": "tesseract/libcurl-4.dll",
+      "sha256": "5bb95c8c98c69ab14be7e30a6287e5f86a9af3e97ab1c8ea70842f63967b396d",
+      "bytes": 1006162
+    },
+    {
+      "file": "tesseract/libdatrie-1.dll",
+      "sha256": "f760aef8a31b7c3670484ca4eabab1ab8e95c14052167e191463f6371c3f0850",
+      "bytes": 34386
+    },
+    {
+      "file": "tesseract/libdeflate.dll",
+      "sha256": "f40014fed434c4d35f118d934aee9e5c8d6cf55879747ca35755a0d241a56669",
+      "bytes": 94619
+    },
+    {
+      "file": "tesseract/libexpat-1.dll",
+      "sha256": "38cf1ace5a8f227675f589c81300d48d575270291b6012da51a30bee87bc5a8e",
+      "bytes": 192011
+    },
+    {
+      "file": "tesseract/libffi-8.dll",
+      "sha256": "f1ed51652b3746c1b4bce497b7041e677e5d80c5ab8198efebb8fc6f75329ae8",
+      "bytes": 33708
+    },
+    {
+      "file": "tesseract/libfontconfig-1.dll",
+      "sha256": "d6c70b7e205f24ff96b29a80849b59c84f8701b311434f64f2bf93bd36bdb163",
+      "bytes": 350185
+    },
+    {
+      "file": "tesseract/libfreetype-6.dll",
+      "sha256": "67434ed595661d1029850d52578c3068d8d23bfdb4c73c300a446dbac7b1e151",
+      "bytes": 787954
+    },
+    {
+      "file": "tesseract/libfribidi-0.dll",
+      "sha256": "84930fd86a3b46b62794a3bbaff21fbbaeaade5ff7cdc70be7f717ad29af87ed",
+      "bytes": 156403
+    },
+    {
+      "file": "tesseract/libgcc_s_seh-1.dll",
+      "sha256": "00194fb242d0d7a731343c29accdc5f6b60cc42771224312134a9d4aa8a8c00a",
+      "bytes": 151731
+    },
+    {
+      "file": "tesseract/libgif-7.dll",
+      "sha256": "a1a179853ae6fad8eb045b8e9f12c55e6fc99929446b02fa345512354cf5e582",
+      "bytes": 41367
+    },
+    {
+      "file": "tesseract/libgio-2.0-0.dll",
+      "sha256": "e4203279ad017c6290c8225c4aacaa8150f95426e3a4f902134cea9c836a134e",
+      "bytes": 1830118
+    },
+    {
+      "file": "tesseract/libglib-2.0-0.dll",
+      "sha256": "e8c0bcf60f6176acf107cce2969a49843a4665d5916d91e08988375ed12c22d5",
+      "bytes": 1481203
+    },
+    {
+      "file": "tesseract/libgmodule-2.0-0.dll",
+      "sha256": "d6d82704153aeafc777a2b81896b70e66516cbbe4a2a9985d8599c36824358d9",
+      "bytes": 26783
+    },
+    {
+      "file": "tesseract/libgobject-2.0-0.dll",
+      "sha256": "7e04e11eebf13f03e76afbae7a61fbd6cb6fd1cf12a15c52de5540c41ad3acbd",
+      "bytes": 356817
+    },
+    {
+      "file": "tesseract/libgraphite2.dll",
+      "sha256": "f927efecd958f0e54a24ae297f86cd6aed05e7fc20e5da0882050ab9ec464395",
+      "bytes": 152538
+    },
+    {
+      "file": "tesseract/libharfbuzz-0.dll",
+      "sha256": "a60c5d19f816c2a9720c94c38c2e1673fa0133da0100811fc2008d5a5edffb68",
+      "bytes": 1357741
+    },
+    {
+      "file": "tesseract/libiconv-2.dll",
+      "sha256": "967189adfbc889fde89aafc867f7a1f02731f8592cf6fd5a4ace1929213e2e13",
+      "bytes": 1118202
+    },
+    {
+      "file": "tesseract/libicudt75.dll",
+      "sha256": "836bd5cac053329121ba95f8242887633d2f57acc0da61e48dd2c524caa55a0e",
+      "bytes": 30743046
+    },
+    {
+      "file": "tesseract/libicuin75.dll",
+      "sha256": "225d01fa26c500261a054d931b8a4473ce2197ec7c47867dde808041c4935cba",
+      "bytes": 3381215
+    },
+    {
+      "file": "tesseract/libicuuc75.dll",
+      "sha256": "ddc63202f2d2f257a5adef3fba2c98e428309373068274050683a8e46aa77070",
+      "bytes": 1932464
+    },
+    {
+      "file": "tesseract/libidn2-0.dll",
+      "sha256": "621f5bfc24cdae8479a69b56de530ab6cee633352ae0bce01885cc6b1eca0371",
+      "bytes": 242965
+    },
+    {
+      "file": "tesseract/libintl-8.dll",
+      "sha256": "42a63cb4c3c28a683d9f6c3510de5ec17849eb18c097fa02cd78aeb800bff202",
+      "bytes": 188681
+    },
+    {
+      "file": "tesseract/libjbig-0.dll",
+      "sha256": "275a827ba6839d47cfdbe059db1b1b403a92ff26e2b76a29362915487868bef2",
+      "bytes": 62083
+    },
+    {
+      "file": "tesseract/libjpeg-8.dll",
+      "sha256": "8b39c028e751cc0efb1b08695a9d272967e6e8d33b7ce6720d3a9a9438ec3cb0",
+      "bytes": 924010
+    },
+    {
+      "file": "tesseract/libleptonica-6.dll",
+      "sha256": "fdc77910d2f907d6129d929a5d98118a3dd1842198a2de879590dfd5e6413a8c",
+      "bytes": 2774254
+    },
+    {
+      "file": "tesseract/libLerc.dll",
+      "sha256": "4ab688c7c5c4afdfee0f519f942759137067a7876a1c1bb825ee575b0a5760b1",
+      "bytes": 761261
+    },
+    {
+      "file": "tesseract/liblz4.dll",
+      "sha256": "35f917274bca8f19677ba66f1b3cc3c83568c3249fc43215fc16e76439c8e856",
+      "bytes": 158649
+    },
+    {
+      "file": "tesseract/liblzma-5.dll",
+      "sha256": "49cc69c10ad1f079fc0a86bfd46be62ba6402266995c77e261fff29bbafdd946",
+      "bytes": 187227
+    },
+    {
+      "file": "tesseract/libopenjp2-7.dll",
+      "sha256": "5ff762ff6d672a06ee502819daf1494aa3aa3acf408805f0429303e026705011",
+      "bytes": 462194
+    },
+    {
+      "file": "tesseract/libpango-1.0-0.dll",
+      "sha256": "3ff3c1105cf4922d18530f3094ddf12996a69e290bd230e7d8ae133b9ae7d217",
+      "bytes": 411128
+    },
+    {
+      "file": "tesseract/libpangocairo-1.0-0.dll",
+      "sha256": "8e96bf3954740622e2ee28a6cc725fddf4cfce866405d00475e6a5a1216d023e",
+      "bytes": 74028
+    },
+    {
+      "file": "tesseract/libpangoft2-1.0-0.dll",
+      "sha256": "9caf81ecd48a4e896b353c0241e83d5787dcc149b38c2dc7e3935c3e9190b9b8",
+      "bytes": 102773
+    },
+    {
+      "file": "tesseract/libpangowin32-1.0-0.dll",
+      "sha256": "40bbb94aee52e886fea46e07d31a326f4941acfedd0306ed7dafd2dbfac2df80",
+      "bytes": 115107
+    },
+    {
+      "file": "tesseract/libpcre2-8-0.dll",
+      "sha256": "fbc71bd904a7500a65786f07b17d6ddbee71ad4916be28a46ecf1ade48ef7f27",
+      "bytes": 405881
+    },
+    {
+      "file": "tesseract/libpixman-1-0.dll",
+      "sha256": "24ac9493db8fc50b75f9f48631c73971245ca9de002f549c3b3c18584eb64d6c",
+      "bytes": 709180
+    },
+    {
+      "file": "tesseract/libpng16-16.dll",
+      "sha256": "da78a17bd5228fb957b97d77595cd8d5d75daf86b900cb0742f36a638ac3d31f",
+      "bytes": 255572
+    },
+    {
+      "file": "tesseract/libpsl-5.dll",
+      "sha256": "d516bbc47418475bbbddfdba4da9d38abf6201329f5f7037750c31d5b4bcdc73",
+      "bytes": 103768
+    },
+    {
+      "file": "tesseract/libsharpyuv-0.dll",
+      "sha256": "60bcc87ac64a834e967e9ec9461be37395dbc090c579f3e23497ef69a5d8323e",
+      "bytes": 57852
+    },
+    {
+      "file": "tesseract/libssh2-1.dll",
+      "sha256": "fe29b88792005f3ab3e86a6c9a514a6c04737fbee77b56be9c4fc0acca74b6ab",
+      "bytes": 255839
+    },
+    {
+      "file": "tesseract/libstdc++-6.dll",
+      "sha256": "a5f344549ca5dd7cb00f1237deab0ce85366e32bb0b85466fecb26743a14f0cc",
+      "bytes": 2400680
+    },
+    {
+      "file": "tesseract/libtesseract-5.dll",
+      "sha256": "7b291a1570cda3f4a218a844bb08ac6eaa94392a459d857da9c685e01e0211ab",
+      "bytes": 3336896
+    },
+    {
+      "file": "tesseract/libthai-0.dll",
+      "sha256": "420e08cedaf9daaabcf8f6c92349d9dadb7b5ad9e4e79d1126bb2a55a7cdbe09",
+      "bytes": 69739
+    },
+    {
+      "file": "tesseract/libtiff-6.dll",
+      "sha256": "33b46b399327b3bcd7cefb63ca4eff7c0696cdf30de37a7ad20d946261e7cdac",
+      "bytes": 600981
+    },
+    {
+      "file": "tesseract/libunistring-5.dll",
+      "sha256": "9267f38109fb1a290c5c0fe28fcf0531909b3135407b57fe398cb6cfa2aa8767",
+      "bytes": 1999287
+    },
+    {
+      "file": "tesseract/libwebp-7.dll",
+      "sha256": "687b8859e1f739dad5800fdc293a6ee1fd0dd4b33380ab283681a5a12eb3d4fa",
+      "bytes": 743580
+    },
+    {
+      "file": "tesseract/libwebpmux-3.dll",
+      "sha256": "ad10bacecd37b44c7c2c813da098a8bf6a42a3bf0152f7f33726d216815558f9",
+      "bytes": 78730
+    },
+    {
+      "file": "tesseract/libwinpthread-1.dll",
+      "sha256": "7ea1053b03879d1cf1decfd284627c4b897f9d4198727182113a8ed005968b51",
+      "bytes": 61343
+    },
+    {
+      "file": "tesseract/libzstd.dll",
+      "sha256": "f216ea8efb5b3bb9ad3d938fb9ac07e3b8f78c2c92faab03d2c468d0b6798a5a",
+      "bytes": 1179848
+    },
+    {
+      "file": "tesseract/LICENSE.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "file": "tesseract/tesseract.exe",
+      "sha256": "ccd044d6cf16eaaad151260e1fcc5e3e1504cd1b8644e940b4f7ae3e315dd0d3",
+      "bytes": 86152
+    },
+    {
+      "file": "tesseract/zlib1.dll",
+      "sha256": "cb7ab3788d10940df874acd97b1821bbb5ee4a91f3eec11982bb5bf7a3c96443",
+      "bytes": 120814
+    },
+    {
+      "file": "tesseract/tessdata/chi_sim.traineddata",
+      "sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730",
+      "bytes": 2469156
+    },
+    {
+      "file": "tesseract/tessdata/chi_tra.traineddata",
+      "sha256": "529c5b5797d64b126065cd55f2bb4c7fd7b15790798091b1ff259941a829330b",
+      "bytes": 2366642
+    },
+    {
+      "file": "tesseract/tessdata/eng.traineddata",
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "bytes": 4113088
+    },
+    {
+      "file": "tesseract/tessdata/osd.traineddata",
+      "sha256": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+      "bytes": 10562727
+    },
+    {
+      "file": "resources/mail-templates/builtin-mail-templates.json",
+      "sha256": "9fc343771ca5c0230f6f50084bb1d5e77736d57feee1c7dae47157fea757cc8d",
+      "bytes": 5778
+    },
+    {
+      "file": "resources/workflow-templates/builtin-supplier-workflows.json",
+      "sha256": "5ae050a771f517f7e4bf1b88a749cdfd9e4e9d8d7b5f6630efc9c5aa8557da65",
+      "bytes": 2122
+    }
+  ]
+}
