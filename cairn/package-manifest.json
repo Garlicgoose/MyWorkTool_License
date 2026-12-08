@@ -1,94 +1,87 @@
 {
-  "version": "1.0.18-beta.1",
+  "version": "1.0.18-beta.2",
   "display_version": "1.18 beta",
-  "filename": "Cairn_1.0.18-beta.1_x64-setup.exe",
-  "tag": "cairn-v1.18-beta.1",
+  "filename": "Cairn_1.0.18-beta.2_x64-setup.exe",
+  "tag": "cairn-v1.18-beta.2",
   "channel": "beta",
   "prerelease": true,
-  "size": 144172719,
-  "sha256": "24e32487815af531f4819b9a52eb06b7f6123ff627ad19e9a9dd4aa78ac7aafb",
+  "size": 144179902,
+  "sha256": "db97ed54866d2addc2e17d65d09a7ca22a4b5601518cbc02d221636a3b4ec41f",
   "parts": [
     {
-      "file": "artifacts/1.0.18-beta.1/verified/installer-001.part",
+      "file": "artifacts/1.0.18-beta.2/verified/installer-001.part",
       "size": 78643200,
-      "sha256": "2d3bb46ecc87cd7498a26b3838ebbb350197593474e595c1a735d50e9d4f6399"
+      "sha256": "6cfb864e7ccbd2832b57d5304893ecfdea7bfb5555a6989e8bc3d3e5ed5c3e43"
     },
     {
-      "file": "artifacts/1.0.18-beta.1/verified/installer-002.part",
-      "size": 65529519,
-      "sha256": "efe7aa0638a313e1c04599749b0b13560c2b4f02e0804bc43b6d09a1b384c5b7"
+      "file": "artifacts/1.0.18-beta.2/verified/installer-002.part",
+      "size": 65536702,
+      "sha256": "5ed0957f124511ebca41183d0970fc7bb29da1cf3bbfbcc8284bef39b8aec43c"
     }
   ],
   "notes": [
-    "# Cairn 1.18 beta",
+    "# Cairn 1.18 beta · 第 2 次更新",
     "",
-    "## 数据共用",
+    "## PNP 与供应商",
     "",
-    "- 统一设置用户姓名，空间管理与成员分栏显示，成员列表增加最后同步时间。",
-    "- 简化加入空间，保留退出后重新加入；更换共享目录保留数据并生成新分享码。",
-    "",
-    "## 付款与 PNP",
-    "",
-    "- Bondex 跟踪增加 Kerry 切换，自动读取 PNP 实验室数据，优先按供应商代码匹配。运单金额文件可替换或移除，超过 8 条记录时表格内部滚动。",
-    "- 付款申请详情增加发票号批量复制、整笔申请备注和状态修改。",
-    "- 付款表格增加申请异常筛选，状态与金额更容易辨认。",
-    "- 修复开启数据共用后首次导入付款数据可能失败的问题。",
-    "- 修复 HK FedEx 发票整理中未改动文件被误判为已变化的问题。",
+    "- PNP 实验室默认显示全部币种，提供 HK FedEx、HK EI、Bondex、Kerry 的主面板筛选，优先按现有供应商代码识别。",
+    "- HKD、CNY 分别汇总并可切换分析币种，统计、登记明细和导出同步应用筛选。",
+    "- PNP 数据加入空间共用，实验室和 Bondex/Kerry 跟踪读取同一空间的数据；补齐重叠周报去重、跨窗口刷新和重新加入空间的处理。",
+    "- 修复运单金额导入中 Excel 极小计算尾差触发的误报，真正超过两位小数的金额仍需核对；失败提示增加单元格和实际值。",
     "",
     "## 界面",
     "",
-    "- 保留白色/克莱因蓝、陶土红及黑色/绿色预设；重新设计紫色、雾灰/靛青及杏纸/琥珀主题，补充语义状态色。",
-    "- 首页快捷操作可选工具箱内容，最多 6 项。",
-    "- 调整邮件中心三栏布局、Case 详情和剪切板卡片。",
-    "- 首页移至工作区首项，Case 位于业务流程下方。",
-    "- Case 顶栏按新参考排列，精简属性栏，去掉重复摘要和下一步，支持自动保存；周期 Case 可设置、启停及删除。",
-    "- 完成 Case 后使用右下角提示。",
-    "- 首页流程进度固定在需要跟进、快捷操作左侧，停滞排行放在下方。",
-    "- 更新面板增加图标和独立版本展示；其他设置及付款表格对齐同步调整。",
-    "- 更新内容支持换行、标题、列表与分段，更新检查由用户手动触发。",
-    "- Case 日期改为日历按钮，进一步缩小属性栏及字号。",
-    "- 用车月度金额卡只显示数字，发票明细去掉运单号列。"
+    "- 业务流程与 Case 使用统一的关联列表，右侧改为小型文字“解绑”按钮。",
+    "- 日历切换按钮放在月份左右两侧，侧栏收起后显示 Cairn 图标。",
+    "",
+    "## 更新",
+    "",
+    "- 安装时明确使用当前程序目录，安装成功且完整版本号一致后再启动。",
+    "- 安装前校验文件并备份程序资源，失败时保留安装文件与诊断结果。",
+    "- 设置中的更新面板显示完整内部版本号，便于区分同为 1.18 beta 的后续更新。",
+    "",
+    "显示版本为 **1.18 beta**，内部版本为 **1.0.18-beta.2**。请在设置 → 更新中手动检查。"
   ],
-  "release_body": "# Cairn 1.18 beta\n\n## 数据共用\n\n- 统一设置用户姓名，空间管理与成员分栏显示，成员列表增加最后同步时间。\n- 简化加入空间，保留退出后重新加入；更换共享目录保留数据并生成新分享码。\n\n## 付款与 PNP\n\n- Bondex 跟踪增加 Kerry 切换，自动读取 PNP 实验室数据，优先按供应商代码匹配。运单金额文件可替换或移除，超过 8 条记录时表格内部滚动。\n- 付款申请详情增加发票号批量复制、整笔申请备注和状态修改。\n- 付款表格增加申请异常筛选，状态与金额更容易辨认。\n- 修复开启数据共用后首次导入付款数据可能失败的问题。\n- 修复 HK FedEx 发票整理中未改动文件被误判为已变化的问题。\n\n## 界面\n\n- 保留白色/克莱因蓝、陶土红及黑色/绿色预设；重新设计紫色、雾灰/靛青及杏纸/琥珀主题，补充语义状态色。\n- 首页快捷操作可选工具箱内容，最多 6 项。\n- 调整邮件中心三栏布局、Case 详情和剪切板卡片。\n- 首页移至工作区首项，Case 位于业务流程下方。\n- Case 顶栏按新参考排列，精简属性栏，去掉重复摘要和下一步，支持自动保存；周期 Case 可设置、启停及删除。\n- 完成 Case 后使用右下角提示。\n- 首页流程进度固定在需要跟进、快捷操作左侧，停滞排行放在下方。\n- 更新面板增加图标和独立版本展示；其他设置及付款表格对齐同步调整。\n- 更新内容支持换行、标题、列表与分段，更新检查由用户手动触发。\n- Case 日期改为日历按钮，进一步缩小属性栏及字号。\n- 用车月度金额卡只显示数字，发票明细去掉运单号列。\n",
+  "release_body": "# Cairn 1.18 beta · 第 2 次更新\n\n## PNP 与供应商\n\n- PNP 实验室默认显示全部币种，提供 HK FedEx、HK EI、Bondex、Kerry 的主面板筛选，优先按现有供应商代码识别。\n- HKD、CNY 分别汇总并可切换分析币种，统计、登记明细和导出同步应用筛选。\n- PNP 数据加入空间共用，实验室和 Bondex/Kerry 跟踪读取同一空间的数据；补齐重叠周报去重、跨窗口刷新和重新加入空间的处理。\n- 修复运单金额导入中 Excel 极小计算尾差触发的误报，真正超过两位小数的金额仍需核对；失败提示增加单元格和实际值。\n\n## 界面\n\n- 业务流程与 Case 使用统一的关联列表，右侧改为小型文字“解绑”按钮。\n- 日历切换按钮放在月份左右两侧，侧栏收起后显示 Cairn 图标。\n\n## 更新\n\n- 安装时明确使用当前程序目录，安装成功且完整版本号一致后再启动。\n- 安装前校验文件并备份程序资源，失败时保留安装文件与诊断结果。\n- 设置中的更新面板显示完整内部版本号，便于区分同为 1.18 beta 的后续更新。\n\n显示版本为 **1.18 beta**，内部版本为 **1.0.18-beta.2**。请在设置 → 更新中手动检查。\n",
   "assets": [
     {
-      "filename": "Cairn_1.0.18-beta.1_x64-portable.zip",
-      "size": 155988203,
-      "sha256": "79dd4dd6d1266b5d26feb2a59158d1845296979836f9b5ddc85b6723da6cef91",
+      "filename": "Cairn_1.0.18-beta.2_x64-portable.zip",
+      "size": 156003090,
+      "sha256": "9ddd36f2d4148a121f03940d0453301f8b685766aae2521479d0d8c85d673e78",
       "parts": [
         {
-          "file": "artifacts/1.0.18-beta.1/verified/portable-001.part",
+          "file": "artifacts/1.0.18-beta.2/verified/portable-001.part",
           "size": 78643200,
-          "sha256": "1de22432c734c1d3195997b8369467d6d0f7e12e2ca0e5bf5f2675a8fb6f5201"
+          "sha256": "ef9243240d9251a62818775a7f74b2609c2441039e5b1adaa9a98a5666952d8b"
         },
         {
-          "file": "artifacts/1.0.18-beta.1/verified/portable-002.part",
-          "size": 77345003,
-          "sha256": "dbbe6e1d2d324b48e0283ec6b2ec98ec5eacfe66ea96e0a575933229e42a0847"
+          "file": "artifacts/1.0.18-beta.2/verified/portable-002.part",
+          "size": 77359890,
+          "sha256": "e5e2c81956a6cdfcf27681029e2f394ba329b1db5a84090a1deb1cd4e9d82dce"
         }
       ]
     },
     {
       "filename": "SHA256SUMS.txt",
       "size": 203,
-      "sha256": "adf56889bd59ec1f91be13ab227fa1420ae80f34ae3cf697f804bb0d0b8460e3",
+      "sha256": "8dee08eb8212412a67eb930ae976b42acc5ff5090d76d2086cdfa885db1a7703",
       "parts": [
         {
-          "file": "artifacts/1.0.18-beta.1/verified/checksums-001.part",
+          "file": "artifacts/1.0.18-beta.2/verified/checksums-001.part",
           "size": 203,
-          "sha256": "adf56889bd59ec1f91be13ab227fa1420ae80f34ae3cf697f804bb0d0b8460e3"
+          "sha256": "8dee08eb8212412a67eb930ae976b42acc5ff5090d76d2086cdfa885db1a7703"
         }
       ]
     },
     {
-      "filename": "Cairn_1.0.18-beta.1_app-files.json",
+      "filename": "Cairn_1.0.18-beta.2_app-files.json",
       "size": 12031,
-      "sha256": "56f3699db97b82f57d322bcb801c835446fdb01511c1e569935bfd31f2b3d057",
+      "sha256": "7a4cf38a0112353c4140d816de49561211d1f534ee15ad34f3b0ad20662018d7",
       "parts": [
         {
-          "file": "artifacts/1.0.18-beta.1/verified/app-files-001.part",
+          "file": "artifacts/1.0.18-beta.2/verified/app-files-001.part",
           "size": 12031,
-          "sha256": "56f3699db97b82f57d322bcb801c835446fdb01511c1e569935bfd31f2b3d057"
+          "sha256": "7a4cf38a0112353c4140d816de49561211d1f534ee15ad34f3b0ad20662018d7"
         }
       ]
     }
