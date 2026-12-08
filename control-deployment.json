@@ -1,9 +1,8 @@
 {
-  "id": "disable-second-329392-1796705592510",
+  "id": "enable-329392-1796706589115080900",
   "action": "set-machine",
   "app": "all",
-  "mode": "disabled",
   "machine_digest": "329392bbc9c3abed3df5859c93ec767f88fbacf2569027579cbd8b56ec626f8c",
-  "enabled": false,
-  "created_at": "2026-12-08T04:53:12.913300+00:00"
+  "enabled": true,
+  "created_at": "2026-12-08T05:09:49.115080+00:00"
 }
