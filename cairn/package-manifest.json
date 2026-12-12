@@ -1,74 +1,71 @@
 {
-  "version": "1.0.23-beta.2",
-  "display_version": "1.23 beta",
-  "filename": "Cairn_1.0.23-beta.2_x64-setup.exe",
-  "tag": "cairn-v1.23-beta.2",
+  "version": "1.0.24-beta.1",
+  "display_version": "1.24 beta",
+  "filename": "Cairn_1.0.24-beta.1_x64-setup.exe",
+  "tag": "cairn-v1.24-beta.1",
   "channel": "beta",
   "prerelease": true,
-  "size": 144096499,
-  "sha256": "a635631268a97a6fba96aa172d786b91fda5348deeaf03958005d898ec5cab61",
+  "size": 144101434,
+  "sha256": "1362e4e50b7997aafabb5ce6edf7518f4079da2ead2866ca126baf928f5151b0",
   "parts": [
     {
-      "file": "artifacts/1.0.23-beta.2/verified/installer-001.part",
+      "file": "artifacts/1.0.24-beta.1/verified/installer-001.part",
       "size": 78643200,
-      "sha256": "ad987fe5cd295241aad0e1c4d0bbc317b959100e2fe9e34630a520c94b30c416"
+      "sha256": "8cfd12f11ebd603ffe79eae625c1272ae822e863a8277f2c0598ab7df84c8ac1"
     },
     {
-      "file": "artifacts/1.0.23-beta.2/verified/installer-002.part",
-      "size": 65453299,
-      "sha256": "c3b1387539a08ffe964cf63b2962c6b7c1cd276536c9cbede1f355413e7edffe"
+      "file": "artifacts/1.0.24-beta.1/verified/installer-002.part",
+      "size": 65458234,
+      "sha256": "f07aa73c8f92c629ecb53f24d6bc9b39edd594d4ecf24094379769b7997eeb17"
     }
   ],
   "notes": [
-    "“发送确认与登记”改为正式功能，移除“测试”“模拟”等字样。",
-    "发送后勾选付款申请并确认，实际登记到付款数据库；重复确认不会产生重复记录。",
-    "确认后自动显示数据库中的登记表格，并支持按照设置中的账单 Excel 模板导出新文件。",
-    "合并审核和单文件审核使用同一套确认与登记面板。",
-    "登记页面恢复 1.18 版的展示表头；Excel 导出独立保留原模板表头。移除确认和登记面板中的说明性文字。",
-    "共享环境中的登记表格和导出读取当前空间的登记数据，离线时也能使用已保存的本机登记结果。",
-    "清空内置 Cover / PNP 模板中的测试付款清单、运行日志、本机路径和示例金额，保留宏、公式和格式。",
-    "补齐 Bondex 合并结果的逐发票登记明细，支持合并后实际落库和模板导出。"
+    "在供应商审核和单文件审核中，点击发送直接打开发送确认面板。发送结果返回后，由用户人工核对、全选并确认登记。",
+    "确认登记后直接显示同次提交返回的登记表，支持按现有 Excel 模板导出。",
+    "本机登记和付款列表更新先完成，共享同步在后台进行。共享目录忙时稍后重试，不再阻塞确认或误报为登记失败。",
+    "修复登记账本有记录、但付款列表缓存缺失发票行或尚未应用本机回执时查不到数据的问题。",
+    "减少发送和确认时对无关历史数据的扫描及同步等待。"
   ],
-  "release_body": "# Cairn 1.23 beta.2\n\n内部版本：1.0.23-beta.2。\n\n- “发送确认与登记”改为正式功能，移除“测试”“模拟”等字样。\n- 发送后勾选付款申请并确认，实际登记到付款数据库；重复确认不会产生重复记录。\n- 确认后自动显示数据库中的登记表格，并支持按照设置中的账单 Excel 模板导出新文件。\n- 合并审核和单文件审核使用同一套确认与登记面板。\n- 登记页面恢复 1.18 版的展示表头；Excel 导出独立保留原模板表头。移除确认和登记面板中的说明性文字。\n- 共享环境中的登记表格和导出读取当前空间的登记数据，离线时也能使用已保存的本机登记结果。\n\n本修正版不改变 Outlook 的发送方式，不重新发送已提交的邮件。\n\n- 清空内置 Cover / PNP 模板中的测试付款清单、运行日志、本机路径和示例金额，保留宏、公式和格式。\n\n- 补齐 Bondex 合并结果的逐发票登记明细，支持合并后实际落库和模板导出。\n",
+  "release_body": "# Cairn 1.24 beta\n\n内部版本：1.0.24-beta.1。\n\n- 在供应商审核和单文件审核中，点击发送直接打开发送确认面板。发送结果返回后，由用户人工核对、全选并确认登记。\n- 确认登记后直接显示同次提交返回的登记表，支持按现有 Excel 模板导出。\n- 本机登记和付款列表更新先完成，共享同步在后台进行。共享目录忙时稍后重试，不再阻塞确认或误报为登记失败。\n- 修复登记账本有记录、但付款列表缓存缺失发票行或尚未应用本机回执时查不到数据的问题。\n- 减少发送和确认时对无关历史数据的扫描及同步等待。\n\n页面仍使用 1.18 的展示表头，Excel 导出沿用原模板；内置 Cover / PNP 模板保持已清空测试记录的状态。\n",
   "assets": [
     {
-      "filename": "Cairn_1.0.23-beta.2_x64-portable.zip",
-      "size": 155923952,
-      "sha256": "0ce98ac895042e4fc9b53a632dc9edcc2c0bf64d4413a05486ccb073477e88bd",
+      "filename": "Cairn_1.0.24-beta.1_x64-portable.zip",
+      "size": 155927492,
+      "sha256": "2ae92395cd81ab599e516a19ef9c1450b2dff29aade2d006e87f711188622f3b",
       "parts": [
         {
-          "file": "artifacts/1.0.23-beta.2/verified/portable-001.part",
+          "file": "artifacts/1.0.24-beta.1/verified/portable-001.part",
           "size": 78643200,
-          "sha256": "3a0edb30db2a352600a9e5394c6a07df4d258e399da6ff6e04cdb41e1cc80aa6"
+          "sha256": "689294369aaca8c2dd5917b6780038752f7fbb54765bebf4aa0896c0b7a1fd29"
         },
         {
-          "file": "artifacts/1.0.23-beta.2/verified/portable-002.part",
-          "size": 77280752,
-          "sha256": "df57b44ae56b24a4f469297f7a07889ebeebd8bcadd3d6e69c7cfec6ee7a0492"
+          "file": "artifacts/1.0.24-beta.1/verified/portable-002.part",
+          "size": 77284292,
+          "sha256": "aa49b061b05848b9f180289011561bb2348ea5177a287ad32b577d87136de377"
         }
       ]
     },
     {
       "filename": "SHA256SUMS.txt",
       "size": 203,
-      "sha256": "79a57cd491604bf25d170389fc63b836ef07b44f28e940077074e0e26aa32821",
+      "sha256": "88090bc146e797f7b7cde5ecccaa5f63b9c912ea62c010ce39b64044c69430b5",
       "parts": [
         {
-          "file": "artifacts/1.0.23-beta.2/verified/checksums-001.part",
+          "file": "artifacts/1.0.24-beta.1/verified/checksums-001.part",
           "size": 203,
-          "sha256": "79a57cd491604bf25d170389fc63b836ef07b44f28e940077074e0e26aa32821"
+          "sha256": "88090bc146e797f7b7cde5ecccaa5f63b9c912ea62c010ce39b64044c69430b5"
         }
       ]
     },
     {
-      "filename": "Cairn_1.0.23-beta.2_app-files.json",
+      "filename": "Cairn_1.0.24-beta.1_app-files.json",
       "size": 12215,
-      "sha256": "4bf9e74432c2270ade003c0b71b382d4efe5cc098ba69d7378b6658eb3070a7e",
+      "sha256": "933d8f70f060699885cbb8e5d0b9c1d0e73c30696d855adafcdaef0c3226ac54",
       "parts": [
         {
-          "file": "artifacts/1.0.23-beta.2/verified/app-files-001.part",
+          "file": "artifacts/1.0.24-beta.1/verified/app-files-001.part",
           "size": 12215,
-          "sha256": "4bf9e74432c2270ade003c0b71b382d4efe5cc098ba69d7378b6658eb3070a7e"
+          "sha256": "933d8f70f060699885cbb8e5d0b9c1d0e73c30696d855adafcdaef0c3226ac54"
         }
       ]
     }
