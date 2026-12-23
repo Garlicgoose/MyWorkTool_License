@@ -1,12 +1,11 @@
 {
-  "version": "1.0.24-beta.1",
-  "installer_url": "https://github.com/Garlicgoose/MyWorkTool_License/releases/download/cairn-v1.24-beta.1/Cairn_1.0.24-beta.1_x64-setup.exe",
-  "sha256": "1362e4e50b7997aafabb5ce6edf7518f4079da2ead2866ca126baf928f5151b0",
+  "version": "1.0.25-beta.1",
+  "installer_url": "https://github.com/Garlicgoose/MyWorkTool_License/releases/download/cairn-v1.25-beta.1/Cairn_1.0.25-beta.1_x64-setup.exe",
+  "sha256": "fc2a6d4059d2030f439df9f7d4d154de1a334c90f5651d533924d84fd0c65bef",
   "notes": [
-    "在供应商审核和单文件审核中，点击发送直接打开发送确认面板。发送结果返回后，由用户人工核对、全选并确认登记。",
-    "确认登记后直接显示同次提交返回的登记表，支持按现有 Excel 模板导出。",
-    "本机登记和付款列表更新先完成，共享同步在后台进行。共享目录忙时稍后重试，不再阻塞确认或误报为登记失败。",
-    "修复登记账本有记录、但付款列表缓存缺失发票行或尚未应用本机回执时查不到数据的问题。",
-    "减少发送和确认时对无关历史数据的扫描及同步等待。"
+    "修复大乘 HUB 仓多项免税费用被误识别为税额的问题，加强增值税发票合计核对。",
+    "大乘共用一个审核邮件模板，保留旧版自定义配置。",
+    "人工审核可选择免税或含税，支持用价税合计或未税金额配合税额登记。",
+    "支持为已发送、待登记的单张增值税发票补录数据，无需重新发送邮件。"
   ]
 }
