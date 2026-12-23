@@ -1,71 +1,70 @@
 {
-  "version": "1.0.24-beta.1",
-  "display_version": "1.24 beta",
-  "filename": "Cairn_1.0.24-beta.1_x64-setup.exe",
-  "tag": "cairn-v1.24-beta.1",
+  "version": "1.0.25-beta.1",
+  "display_version": "1.25 beta",
+  "filename": "Cairn_1.0.25-beta.1_x64-setup.exe",
+  "tag": "cairn-v1.25-beta.1",
   "channel": "beta",
   "prerelease": true,
-  "size": 144101434,
-  "sha256": "1362e4e50b7997aafabb5ce6edf7518f4079da2ead2866ca126baf928f5151b0",
+  "size": 144131555,
+  "sha256": "fc2a6d4059d2030f439df9f7d4d154de1a334c90f5651d533924d84fd0c65bef",
   "parts": [
     {
-      "file": "artifacts/1.0.24-beta.1/verified/installer-001.part",
+      "file": "artifacts/1.0.25-beta.1/verified/installer-001.part",
       "size": 78643200,
-      "sha256": "8cfd12f11ebd603ffe79eae625c1272ae822e863a8277f2c0598ab7df84c8ac1"
+      "sha256": "8576e7118ac03ee25530769953dac2feb3a612abd9283d61c12cdaee4fed7686"
     },
     {
-      "file": "artifacts/1.0.24-beta.1/verified/installer-002.part",
-      "size": 65458234,
-      "sha256": "f07aa73c8f92c629ecb53f24d6bc9b39edd594d4ecf24094379769b7997eeb17"
+      "file": "artifacts/1.0.25-beta.1/verified/installer-002.part",
+      "size": 65488355,
+      "sha256": "f5a5a59d075bfc97b790eeb4cfaa15a87ee265d9683eca9033d7b119fe134e0c"
     }
   ],
   "notes": [
-    "在供应商审核和单文件审核中，点击发送直接打开发送确认面板。发送结果返回后，由用户人工核对、全选并确认登记。",
-    "确认登记后直接显示同次提交返回的登记表，支持按现有 Excel 模板导出。",
-    "本机登记和付款列表更新先完成，共享同步在后台进行。共享目录忙时稍后重试，不再阻塞确认或误报为登记失败。",
-    "修复登记账本有记录、但付款列表缓存缺失发票行或尚未应用本机回执时查不到数据的问题。",
-    "减少发送和确认时对无关历史数据的扫描及同步等待。"
+    "修复大乘 HUB 仓多项免税费用被误识别为税额的问题，加强增值税发票合计核对。",
+    "大乘共用一个审核邮件模板，保留旧版自定义配置。",
+    "人工审核可选择免税或含税，支持用价税合计或未税金额配合税额登记。",
+    "支持为已发送、待登记的单张增值税发票补录数据，无需重新发送邮件。"
   ],
-  "release_body": "# Cairn 1.24 beta\n\n内部版本：1.0.24-beta.1。\n\n- 在供应商审核和单文件审核中，点击发送直接打开发送确认面板。发送结果返回后，由用户人工核对、全选并确认登记。\n- 确认登记后直接显示同次提交返回的登记表，支持按现有 Excel 模板导出。\n- 本机登记和付款列表更新先完成，共享同步在后台进行。共享目录忙时稍后重试，不再阻塞确认或误报为登记失败。\n- 修复登记账本有记录、但付款列表缓存缺失发票行或尚未应用本机回执时查不到数据的问题。\n- 减少发送和确认时对无关历史数据的扫描及同步等待。\n\n页面仍使用 1.18 的展示表头，Excel 导出沿用原模板；内置 Cover / PNP 模板保持已清空测试记录的状态。\n",
+  "release_body": "# Cairn 1.25 beta\n\n- 修复大乘 HUB 仓多项免税费用被误识别为税额的问题，加强增值税发票合计核对。\n- 大乘共用一个审核邮件模板，保留旧版自定义配置。\n- 人工审核可选择免税或含税，支持用价税合计或未税金额配合税额登记。\n- 支持为已发送、待登记的单张增值税发票补录数据，无需重新发送邮件。\n",
   "assets": [
     {
-      "filename": "Cairn_1.0.24-beta.1_x64-portable.zip",
-      "size": 155927492,
-      "sha256": "2ae92395cd81ab599e516a19ef9c1450b2dff29aade2d006e87f711188622f3b",
+      "filename": "Cairn_1.0.25-beta.1_x64-portable.zip",
+      "size": 155952522,
+      "sha256": "f4e9f6c1a3ac6ebda69b293b5451a1a53052bfbf038e1959915955ea098e863a",
       "parts": [
         {
-          "file": "artifacts/1.0.24-beta.1/verified/portable-001.part",
+          "file": "artifacts/1.0.25-beta.1/verified/portable-001.part",
           "size": 78643200,
-          "sha256": "689294369aaca8c2dd5917b6780038752f7fbb54765bebf4aa0896c0b7a1fd29"
+          "sha256": "d4ffe8cad33c6dff25a1654abdab44f1a1cf5537e6946e93e53b2610841e8ac1"
         },
         {
-          "file": "artifacts/1.0.24-beta.1/verified/portable-002.part",
-          "size": 77284292,
-          "sha256": "aa49b061b05848b9f180289011561bb2348ea5177a287ad32b577d87136de377"
+          "file": "artifacts/1.0.25-beta.1/verified/portable-002.part",
+          "size": 77309322,
+          "sha256": "045fe0d644f907a16c62e4c41e4cc79fc82c36560556f78df1601c749be6847e"
         }
       ]
     },
     {
       "filename": "SHA256SUMS.txt",
       "size": 203,
-      "sha256": "88090bc146e797f7b7cde5ecccaa5f63b9c912ea62c010ce39b64044c69430b5",
+      "sha256": "992f4cf329f7b7666323bf1ed7f7559194fc241c072ac2d1fdd54e1ae6cbda74",
       "parts": [
         {
-          "file": "artifacts/1.0.24-beta.1/verified/checksums-001.part",
+          "file": "artifacts/1.0.25-beta.1/verified/checksums-001.part",
           "size": 203,
-          "sha256": "88090bc146e797f7b7cde5ecccaa5f63b9c912ea62c010ce39b64044c69430b5"
+          "sha256": "992f4cf329f7b7666323bf1ed7f7559194fc241c072ac2d1fdd54e1ae6cbda74"
         }
       ]
     },
     {
-      "filename": "Cairn_1.0.24-beta.1_app-files.json",
+      "filename": "Cairn_1.0.25-beta.1_app-files.json",
       "size": 12215,
-      "sha256": "933d8f70f060699885cbb8e5d0b9c1d0e73c30696d855adafcdaef0c3226ac54",
+      "sha256": "4399c842ceb8a054b66145bf6bfed7a78d65c42432d38554ae883c191a886fae",
       "parts": [
         {
-          "file": "artifacts/1.0.24-beta.1/verified/app-files-001.part",
+          "file": "artifacts/1.0.25-beta.1/verified/app-files-001.part",
           "size": 12215,
-          "sha256": "933d8f70f060699885cbb8e5d0b9c1d0e73c30696d855adafcdaef0c3226ac54"
+          "sha256": "4399c842ceb8a054b66145bf6bfed7a78d65c42432d38554ae883c191a886fae"
         }
       ]
     }
